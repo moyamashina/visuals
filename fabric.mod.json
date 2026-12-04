@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "visuals",
+  "version": "${version}",
+  "name": "Pretty Visuals",
+  "description": "Jump circles, China hat, trails and hit effects.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.visuals.VisualsMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
